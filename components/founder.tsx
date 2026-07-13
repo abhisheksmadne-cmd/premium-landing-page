@@ -6,7 +6,7 @@ export function Founder() {
         {/* Image */}
         <div className="film-grain relative overflow-hidden">
           <img
-            src="/images/abhishek.jpg"
+            src="/images/abhishek-founder.jpg"
             alt="Abhishek Madne, Founder of First Embers"
             className="aspect-[4/5] w-full object-cover grayscale"
           />
